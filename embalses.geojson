@@ -280,13 +280,13 @@
         "pais": "Argentina / Paraguay",
         "rio": "Río Paraná",
         "capacidad_mw": 4050.0,
-        "volumen_pct": 68.5,
+        "volumen_pct": 92.8,
         "fecha_actualizacion": "2026-12-16",
-        "fuente_datos": "EBY (Estimación)",
-        "color_hex": "#27AE60",
-        "estado_desc": "Condición Óptima",
-        "diff_num": 0.0,
-        "diferencial_str": "0.0%"
+        "fuente_datos": "EBY Boletín (82.96 mSNM)",
+        "color_hex": "#E74C3C",
+        "estado_desc": "Riesgo Desbordamiento (>85%)",
+        "diff_num": 24.3,
+        "diferencial_str": "+24.3%"
       }
     },
     {
